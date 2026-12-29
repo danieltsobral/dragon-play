@@ -2005,7 +2005,4 @@ Este projeto foi arquitetado, desenvolvido, blindado e entregue em produção co
 
 ---
 
-<div align="center">
-
-** Dragon Play — Documentação Técnica de 
 </div>
