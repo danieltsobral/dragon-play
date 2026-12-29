@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐉 Dragon Play — Plataforma Enterprise de Gestão Operacional, Monitoramento DNS, CRM & Controle Financeiro
+# Dragon Play — Plataforma Enterprise de Gestão Operacional, Monitoramento DNS, CRM & Controle Financeiro
 
 **Arquitetura Full-Stack de Alta Confiabilidade · Dual-Database (SQLite Edge & PostgreSQL Cloud) · Monitoramento DNS Assíncrono · Hardening de Segurança Enterprise**
 
