@@ -2007,9 +2007,5 @@ Este projeto foi arquitetado, desenvolvido, blindado e entregue em produção co
 
 <div align="center">
 
-**🐉 Dragon Play — Documentação Técnica de Portfólio (Freelance NDA)**  
-*100% Concluído, Entregue e Operando em Produção · Evolução Contínua Ativa*
-
-[⬆️ Voltar ao Topo](#-dragon-play--plataforma-enterprise-de-gest%C3%A3o-operacional-monitoramento-dns-crm--controle-financeiro) · [🏗️ Arquitetura](./docs/ARCHITECTURE.md) · [🛡️ Segurança & NDA](./docs/SECURITY_AND_NDA.md) · [📄 Licença NDA](./LICENSE-NDA.md)
-
+** Dragon Play — Documentação Técnica de 
 </div>
